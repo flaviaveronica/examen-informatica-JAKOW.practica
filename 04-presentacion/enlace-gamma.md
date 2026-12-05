@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** [[GAMMA](https://gamma.app/docs/Riesgos-criticos-en-la-molienda-industrial-97un0rh3zpvdshv)]
 
 ## Estructura obligatoria (6 láminas)
 1. Portada (módulo, nombre, tecnicatura)
